@@ -1,0 +1,89 @@
+body {
+    font-family: Arial;
+    background-image: url("https://wallpapercave.com/wp/mgzsweL.jpg");
+   background-size: cover;        /* full screen cover */
+    background-repeat: no-repeat;  /* repeat aagadhu */
+    background-position: center;   /* center align */
+}
+.container {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+     background: rgba(255, 255, 255, 0.3); /* transparent white */
+    border: 2px solid white;              /* border */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    transform: scale(1.03);
+    box-shadow: 5px 5px 25px black;
+
+}
+
+h2 {
+    text-align: center;
+}
+label {
+    display: block;
+    width: 80%;
+    margin: 10px auto 5px;
+    text-align: left;
+    color: black;
+    font-weight: bold;
+}
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 8px 0;
+    text-align: center;
+    background: transparent;
+    border: 2px solid black;
+    display: block;
+    margin: 10px auto;  /* auto = center */
+    color:gray;        /* light color */
+    font-size: 15px;
+color: black;
+}
+  input::-webkit-input-placeholder {
+    color: black;
+}
+input:-ms-input-placeholder {
+    color: white;
+}
+
+button{
+    display: block;
+    width:200px;
+    margin: 20px auto;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor:pointer;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+/* TABLE PAGE */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #ddd;
+}

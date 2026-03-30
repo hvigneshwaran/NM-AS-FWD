@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration</h2>
+
+    <form id="form">
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter Name">
+        <div id="nameError" class="error"></div>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter Email">
+        <div id="emailError" class="error"></div>
+
+        <label>DOB</label>
+        <input type="date" id="dob">
+        <div id="dobError" class="error"></div>
+
+        <label>Phone</label>
+        <input type="text" id="phone" placeholder="Enter Mobile">
+        <div id="phoneError" class="error"></div>
+
+        <label>Course</label>
+        <input type="text" id="course" placeholder="Enter Course">
+
+        <label>Year</label>
+        <input type="text" id="year" placeholder="Enter Year">
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+<div id="tableSection" style="display:none;">
+    <h2>Your Details</h2>
+
+    <table id="dataTable">
+        <tr>
+            <th>Name</th>
+            <th>DOB</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Course</th>
+            <th>Year</th>
+        </tr>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
